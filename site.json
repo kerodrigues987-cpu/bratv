@@ -70,24 +70,24 @@
  ],
  "stats": [
   {
-   "valor": "5000",
+   "valor": "4544",
    "destaque": "+",
-   "label": "canais ao vivo"
+   "label": "Canais ao vivo"
   },
   {
-   "valor": "50000",
+   "valor": "56087",
    "destaque": "+",
-   "label": "filmes e séries"
+   "label": "Filmes e séries"
   },
   {
    "valor": "FHD e 4K",
    "destaque": "",
-   "label": "qualidade de imagem"
+   "label": "Qualidade de imagem"
   },
   {
    "valor": "R$ ",
    "destaque": "0",
-   "label": "de mensalidade, para sempre"
+   "label": "De mensalidade, para sempre"
   }
  ],
  "top10": [
@@ -241,7 +241,8 @@
    "titulo": "Toy Story 5",
    "genero": "Animação",
    "img": "img/k-toystory5.jpg",
-   "idade": "L"
+   "idade": "L",
+   "selo": "Novo"
   },
   {
    "titulo": "Detetives de 4 Patas",
