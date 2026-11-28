@@ -21,18 +21,18 @@
   },
   {
    "tipo": "Estreia",
-   "titulo": "Jogos Vorazess: Amanhecer na Colheita",
+   "titulo": "Jogos Vorazes: Amanhecer na Colheita",
    "estilo": "long",
    "tituloNaArte": false,
    "relevancia": "98%",
    "ano": "2026",
-   "idade": "14",
+   "idade": "16",
    "genero": "Ação",
    "qualidade": "4K",
    "aoVivo": false,
    "sinopse": "A 50ª edição dos Jogos Vorazes tem o dobro de tributos. Um deles é o jovem Haymitch Abernathy.",
    "img": "img/b-jogosvorazes.jpg",
-   "imgMobile": "",
+   "imgMobile": "img/up-mx0r4wxc-2ron.jpg",
    "posicao": ""
   },
   {
@@ -47,8 +47,8 @@
    "qualidade": "HD",
    "aoVivo": true,
    "sinopse": "O jogo mais esperado da rodada, ao vivo e sem pagar pacote extra. Narração, pós-jogo e melhores momentos.",
-   "img": "img/b-estadio.jpg",
-   "imgMobile": "",
+   "img": "img/up-mx0r7q05-qpm0.jpg",
+   "imgMobile": "img/up-mx0r7vfs-nxe9.jpg",
    "posicao": ""
   },
   {
@@ -64,7 +64,7 @@
    "aoVivo": false,
    "sinopse": "Elisabeth enfrenta as intrigas da corte de Viena e o peso de ser imperatriz.",
    "img": "img/b-empress.jpg",
-   "imgMobile": "",
+   "imgMobile": "img/up-mx0r96he-tfvy.jpg",
    "posicao": ""
   }
  ],
